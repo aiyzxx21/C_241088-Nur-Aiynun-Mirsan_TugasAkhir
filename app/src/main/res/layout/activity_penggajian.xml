@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Penggajian Karyawan"
+            android:textColor="#172554"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pilih Karyawan"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spKaryawanGaji"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bulan"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spBulanGaji"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tahun"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etTahunGaji"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: 2026"
+            android:inputType="number"
+            android:singleLine="true"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gaji Pokok"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvGajiPokok"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rp0"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#E8EEF8"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tunjangan"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etTunjanganGaji"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan tunjangan"
+            android:inputType="numberDecimal"
+            android:singleLine="true"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jumlah Alpa"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvJumlahAlpa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 hari"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#E8EEF8"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Potongan Otomatis"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvPotonganGaji"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rp0"
+            android:textColor="#DC2626"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#FCE7E7"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Gaji Diterima"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvTotalGaji"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rp0"
+            android:textColor="#15803D"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:background="#DCFCE7"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tanggal Bayar"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etTanggalBayar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="YYYY-MM-DD"
+            android:inputType="date"
+            android:singleLine="true"
+            android:layout_marginBottom="18dp" />
+
+        <Button
+            android:id="@+id/btnHitungGaji"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hitung Gaji" />
+
+        <Button
+            android:id="@+id/btnSimpanGaji"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Penggajian"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnKembaliGaji"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kembali"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Riwayat Penggajian"
+            android:textColor="#172554"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:id="@+id/containerPenggajian"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</ScrollView>

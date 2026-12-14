@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.KaryaOne">
+
+        <!-- Halaman Registrasi -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <!-- Halaman Dashboard -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- Halaman Login sebagai halaman pertama -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Halaman Jabatan -->
+        <activity
+            android:name=".JabatanActivity"
+            android:exported="false" />
+
+        <!-- Halaman Karyawan -->
+        <activity
+            android:name=".KaryawanActivity"
+            android:exported="false" />
+
+        <!-- Halaman Absensi -->
+        <activity
+            android:name=".AbsensiActivity"
+            android:exported="false" />
+
+        <!-- Halaman Penggajian -->
+        <activity
+            android:name=".PenggajianActivity"
+            android:exported="false" />
+
+        <!-- Halaman Laporan Penggajian -->
+        <activity
+            android:name=".LaporanPenggajianActivity"
+            android:exported="false" />
+
+        <!-- Halaman Laporan Absensi -->
+        <activity
+            android:name=".LaporanAbsensiActivity"
+            android:exported="false" />
+
+        <!-- Halaman Profil -->
+        <activity
+            android:name=".ProfilActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

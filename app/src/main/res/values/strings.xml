@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">karyaOne</string>
+
+    <string-array name="jenis_kelamin">
+        <item>Laki-laki</item>
+        <item>Perempuan</item>
+    </string-array>
+
+    <string-array name="status_absensi">
+        <item>Hadir</item>
+        <item>Izin</item>
+        <item>Sakit</item>
+        <item>Alpa</item>
+    </string-array>
+</resources>

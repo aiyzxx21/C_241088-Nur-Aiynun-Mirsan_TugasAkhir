@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Data Karyawan"
+            android:textColor="#202938"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Kelola informasi data karyawan perusahaan"
+            android:textColor="#687386"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Nama Karyawan"
+            android:textStyle="bold"
+            android:textColor="#202938" />
+
+        <EditText
+            android:id="@+id/etNamaKaryawan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Masukkan nama karyawan"
+            android:inputType="textCapWords"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Jabatan"
+            android:textStyle="bold"
+            android:textColor="#202938" />
+
+        <Spinner
+            android:id="@+id/spJabatan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="#2457C5" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Jenis Kelamin"
+            android:textStyle="bold"
+            android:textColor="#202938" />
+
+        <Spinner
+            android:id="@+id/spJenisKelamin"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:entries="@array/jenis_kelamin" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Alamat"
+            android:textStyle="bold"
+            android:textColor="#202938" />
+
+        <EditText
+            android:id="@+id/etAlamat"
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:gravity="top"
+            android:hint="Masukkan alamat"
+            android:inputType="textMultiLine"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Nomor HP"
+            android:textStyle="bold"
+            android:textColor="#202938" />
+
+        <EditText
+            android:id="@+id/etNoHp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Masukkan nomor HP"
+            android:inputType="phone"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Tanggal Masuk"
+            android:textStyle="bold"
+            android:textColor="#202938" />
+
+        <EditText
+            android:id="@+id/etTanggalMasuk"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Contoh: 2026-12-10"
+            android:inputType="date"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btnSimpanKaryawan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:text="Simpan Karyawan"
+            android:textAllCaps="false"
+            android:backgroundTint="#2457C5" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="DAFTAR KARYAWAN"
+            android:textColor="#202938"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/containerKaryawan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnKembaliKaryawan"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="25dp"
+            android:text="Kembali ke Dashboard"
+            android:textAllCaps="false"
+            android:backgroundTint="#687386" />
+
+    </LinearLayout>
+</ScrollView>

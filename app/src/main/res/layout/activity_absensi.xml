@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Data Absensi"
+            android:textColor="#202938"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Kelola kehadiran karyawan perusahaan"
+            android:textColor="#687386"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Nama Karyawan"
+            android:textColor="#202938"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spKaryawanAbsensi"
+            android:layout_width="match_parent"
+            android:layout_height="55dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Tanggal Absensi"
+            android:textColor="#202938"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etTanggalAbsensi"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="YYYY-MM-DD"
+            android:inputType="date"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Jam Masuk"
+            android:textColor="#202938"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etJamMasuk"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="HH:MM"
+            android:inputType="time"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Jam Keluar"
+            android:textColor="#202938"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etJamKeluar"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="HH:MM"
+            android:inputType="time"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Status Kehadiran"
+            android:textColor="#202938"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spStatusAbsensi"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:entries="@array/status_absensi" />
+
+        <Button
+            android:id="@+id/btnSimpanAbsensi"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:text="Simpan Absensi"
+            android:textAllCaps="false"
+            android:backgroundTint="#2457C5" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="DAFTAR ABSENSI"
+            android:textColor="#202938"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/containerAbsensi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnKembaliAbsensi"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="25dp"
+            android:text="Kembali ke Dashboard"
+            android:textAllCaps="false"
+            android:backgroundTint="#687386" />
+
+    </LinearLayout>
+</ScrollView>

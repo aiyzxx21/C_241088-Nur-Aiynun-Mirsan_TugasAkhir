@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Laporan Penggajian"
+            android:textColor="#172554"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Rekapitulasi pembayaran gaji karyawan"
+            android:textColor="#687386"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Pilih Bulan"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spFilterBulan"
+            android:layout_width="match_parent"
+            android:layout_height="50dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Pilih Tahun"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etFilterTahun"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: 2026"
+            android:inputType="number"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/btnFilterLaporan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:text="Tampilkan Laporan"
+            android:textAllCaps="false"
+            android:backgroundTint="#2457C5" />
+
+
+        <Button
+            android:id="@+id/btnExportPDF"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="10dp"
+            android:text="Ekspor Laporan ke PDF"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            android:backgroundTint="#16845B" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Ringkasan Penggajian"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#172554" />
+
+        <TextView
+            android:id="@+id/tvJumlahTransaksi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:layout_marginTop="12dp"
+            android:background="#DBEAFE"
+            android:text="Jumlah Transaksi: 0"
+            android:textColor="#1E40AF"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvTotalGajiPokok"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:text="Total Gaji Pokok: Rp0" />
+
+        <TextView
+            android:id="@+id/tvTotalTunjangan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:text="Total Tunjangan: Rp0" />
+
+        <TextView
+            android:id="@+id/tvTotalPotongan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:text="Total Potongan: Rp0" />
+
+        <TextView
+            android:id="@+id/tvTotalDibayarkan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:background="#DCFCE7"
+            android:text="Total Gaji Dibayarkan: Rp0"
+            android:textColor="#166534"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Detail Transaksi"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#172554" />
+
+        <LinearLayout
+            android:id="@+id/containerLaporan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnKembaliLaporan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:text="Kembali"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+</ScrollView>
